@@ -1,0 +1,26 @@
+/* le di estilos al menu */
+.navbar-nav{
+    
+    max-width: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+  
+ }
+ 
+ 
+.navbar-nav a{
+    color: #000000;
+    font-size: 1.2em;
+    margin: 10px;
+    text-decoration: none;
+         
+}
+a:active {
+  color: #FF0000; /* Rojo, cambia por el color que quieras */
+}
+
+
+
+

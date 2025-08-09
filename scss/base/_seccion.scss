@@ -1,0 +1,155 @@
+@import"mixins";
+
+.seccion-header {
+
+  background-image: url(/imagenes/contruccion\ \(2\).jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 99999;
+
+}
+
+.seccion-header h2 {
+  @include flex-centrado;
+
+}
+
+.seccion-header-nosotros {
+  background-image: url('/imagenes/contruccion\ \(1\).jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 99999;
+
+}
+
+
+.seccion-header-nosotros h2 {
+
+  @include flex-centrado;
+
+
+}
+
+.seccion-uno-nosotros img {
+
+  width: 100%;
+  margin-left: 0px;
+  padding: 30px;
+
+}
+
+.seccion-tres-nosotros {
+  display: flex;
+  gap: 10px;
+
+
+
+}
+
+.seccion-tres-nosotros div img {
+  width: 100%;
+}
+
+.seccion-header-servicios-uno {
+  background-image: url('/imagenes/architect-3979490_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 99999;
+
+
+}
+
+.seccion-header-servicios-uno h2 {
+  @include flex-centrado;
+
+}
+
+.seccion-dos-servicios div img {
+
+  width: 40%;
+  margin-left: 500px;
+  padding: 30px;
+
+}
+
+.seccion-header-galeria-uno {
+  background-image: url('/imagenes/Construccion-de-casas-llave-en-mano-modelos-de-vivienda-1170x740.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 99999;
+
+  h2 {
+    @include flex-centrado;
+  }
+
+
+}
+
+#carouselExampleCaptions {
+  width: 50%;
+  margin: auto;
+  padding: 30px;
+}
+
+.galeria-grid {
+  height: 125vh;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 1.3rem;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+  }
+
+  .uno {
+    grid-column: 1 / span 2;
+
+  }
+
+  .tres {
+    grid-row: span 2
+  }
+
+  .cinco {
+    grid-column: span 2;
+  }
+
+}
+
+.seccion-header-contacto-uno {
+  background-image: url('/imagenes/excavator-1174428_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 99999;
+
+  h2 {
+    @include flex-centrado;
+  }
+}
+
+.seccion-contactos-empresa {
+
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 100px;
+  width: 100%;
+}
+
+.seccion-contactos-empresa div {
+
+  border: 1px solid rgb(245, 245, 248);
+  padding: 10px;
+
+
+
+
+}

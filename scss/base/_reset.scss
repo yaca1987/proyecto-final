@@ -1,0 +1,48 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+list-style: none;
+}
+/* bdy le di los estilos de fuente */
+.body-principal{
+    font-family: "Poppins", sans-serif;
+    background-color: beige;
+
+    h1{
+        color: aqua;
+        text-align: center;
+        font-size: 2.0 em;
+    }
+    h2{ color: blue;
+    text-align: center;
+    font-size: 1.8 em;
+    }
+    p{
+        color: black;
+        text-align: center;
+         font-size: 1.1 em;
+    }
+}
+
+.btn-btn-primary{
+width: 7%;
+margin-left:50%;
+margin-bottom: 30px;
+background-color: aqua;
+
+
+
+}
+.btn-btn-primary:hover{
+    background-color: #007bff;
+border-radius: 5px;
+transition: background-color 0.3s
+
+}
+.footer-web-contruccion {
+   p{
+     color: dimgray;
+   }
+}
